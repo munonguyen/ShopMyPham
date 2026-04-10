@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <title>Aura Beauty - Đăng Nhập</title>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="author" content="NhomX">
+  <meta name="keywords" content="mỹ phẩm, skincare, makeup, nước hoa, beauty ecommerce">
+  <meta name="description" content="Đăng nhập hoặc tạo tài khoản Aura Beauty để lưu wishlist, theo dõi đơn hàng và nhận ưu đãi.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+  <link rel="stylesheet" type="text/css" href="icomoon/icomoon.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+  <link rel="stylesheet" type="text/css" href="css/vendor.css">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&amp;family=Lustria&amp;display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="preloader-wrapper">
+    <div class="preloader"></div>
+  </div>
+
+  <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasSearch" aria-labelledby="offcanvasSearchLabel">
+    <div class="offcanvas-header justify-content-between">
+      <h4 class="text-primary text-uppercase mb-0" id="offcanvasSearchLabel">Tìm kiếm</h4>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Đóng"></button>
+    </div>
+    <div class="offcanvas-body">
+      <form id="search-form" class="search-panel">
+        <input type="text" class="form-control" placeholder="Tìm serum, kem chống nắng, son dưỡng...">
+        <button class="btn btn-primary mt-3 w-100" type="submit">Tìm sản phẩm</button>
+      </form>
+      <div class="mt-4">
+        <p class="text-muted mb-2">Gợi ý nhanh</p>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="quick-chip" href="shop.html">Serum</a>
+          <a class="quick-chip" href="shop.html">Chống nắng</a>
+          <a class="quick-chip" href="shop.html">Son dưỡng</a>
+          <a class="quick-chip" href="blog.html">Routine da dầu</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav aria-label="Điều hướng chính" class="main-menu d-flex navbar fixed-top navbar-expand-lg py-lg-4">
+    <div class="container">
+      <div class="main-logo">
+        <a href="index.html" aria-label="Aura Beauty">
+          <img src="images/logo.png" alt="Aura Beauty Logo" class="img-fluid">
+        </a>
+      </div>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Mở menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end bg-black" tabindex="-1" id="offcanvasNavbar">
+        <div class="offcanvas-header justify-content-between">
+          <img src="images/logo.png" alt="Aura Beauty Logo" class="offcanvas-logo">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Đóng"></button>
+        </div>
+        <div class="offcanvas-body justify-content-between align-items-center">
+          <ul class="navbar-nav menu-list list-unstyled d-flex gap-md-2 ps-lg-4 mb-0">
+            <li class="nav-item"><a href="index.html" class="nav-link mx-2">Trang chủ</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link mx-2">Giới thiệu</a></li>
+            <li class="nav-item"><a href="shop.html" class="nav-link mx-2">Sản phẩm</a></li>
+            <li class="nav-item"><a href="blog.html" class="nav-link mx-2">Blog</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link mx-2">Liên hệ</a></li>
+            <li class="nav-item"><a href="faq.html" class="nav-link mx-2">FAQ</a></li>
+            <li class="nav-item"><a href="careers.html" class="nav-link mx-2">Tuyển dụng</a></li>
+          </ul>
+          <ul class="nav-actions d-flex list-unstyled m-0 align-items-center">
+            <li><a href="login.html" class="nav-icon-link" title="Đăng nhập" aria-label="Đăng nhập"><iconify-icon icon="healthicons:person"></iconify-icon></a></li>
+            <li><a href="cart.html" class="nav-icon-link cart-link" title="Giỏ hàng" aria-label="Giỏ hàng"><iconify-icon icon="mdi:cart"></iconify-icon><span>03</span></a></li>
+            <li><a href="#" class="nav-icon-link" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSearch" aria-controls="offcanvasSearch" title="Tìm kiếm" aria-label="Tìm kiếm"><iconify-icon icon="tabler:search"></iconify-icon></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="login-section">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="login-image">
+              <div class="login-image-content">
+                <p class="eyebrow text-white">Aura Account</p>
+                <h1 class="text-white text-uppercase">Lưu wishlist và ưu đãi của bạn</h1>
+                <p>Đăng nhập để theo dõi đơn hàng, lưu sản phẩm yêu thích và nhận gợi ý routine cá nhân.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="login-card">
+              <div class="tab-switch mb-4">
+                <button class="tab-btn active" type="button" id="loginTab" onclick="switchTab('login')">Đăng nhập</button>
+                <button class="tab-btn" type="button" id="registerTab" onclick="switchTab('register')">Đăng ký</button>
+              </div>
+              <form id="loginForm" class="mt-4">
+                <div class="form-floating mb-3">
+                  <input type="email" class="form-control rounded-3 border-0 bg-light" id="floatingEmail" placeholder="name@example.com">
+                  <label for="floatingEmail" class="text-muted"><iconify-icon icon="solar:letter-bold-duotone" class="me-2 text-primary"></iconify-icon>Email</label>
+                </div>
+                <div class="form-floating mb-3 position-relative">
+                  <input type="password" id="loginPassword" class="form-control rounded-3 border-0 bg-light" placeholder="Mật khẩu" autocomplete="current-password">
+                  <label for="loginPassword" class="text-muted"><iconify-icon icon="solar:lock-password-bold-duotone" class="me-2 text-primary"></iconify-icon>Mật khẩu</label>
+                  <button class="password-toggle position-absolute end-0 top-50 translate-middle-y me-3 border-0 bg-transparent text-muted" type="button" onclick="togglePassword('loginPassword', this)" aria-label="Hiện hoặc ẩn mật khẩu">
+                    <iconify-icon icon="mdi:eye-outline" class="fs-5"></iconify-icon>
+                  </button>
+                </div>
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="rememberMe">
+                    <label class="form-check-label text-muted small" for="rememberMe">Ghi nhớ đăng nhập</label>
+                  </div>
+                  <a href="#" class="text-primary small text-decoration-underline">Quên mật khẩu?</a>
+                </div>
+                <button class="btn btn-primary w-100 rounded-pill py-3 fw-bold shadow-sm" type="submit">Đăng nhập</button>
+              </form>
+              <form id="registerForm" class="mt-4" style="display:none;">
+                <div class="form-floating mb-3">
+                  <input type="text" class="form-control rounded-3 border-0 bg-light" id="floatingName" placeholder="Họ và tên">
+                  <label for="floatingName" class="text-muted"><iconify-icon icon="solar:user-bold-duotone" class="me-2 text-primary"></iconify-icon>Họ và tên</label>
+                </div>
+                <div class="form-floating mb-3">
+                  <input type="email" class="form-control rounded-3 border-0 bg-light" id="floatingRegEmail" placeholder="Email">
+                  <label for="floatingRegEmail" class="text-muted"><iconify-icon icon="solar:letter-bold-duotone" class="me-2 text-primary"></iconify-icon>Email</label>
+                </div>
+                <div class="form-floating mb-4 position-relative">
+                  <input type="password" id="registerPassword" class="form-control rounded-3 border-0 bg-light" placeholder="Mật khẩu" autocomplete="new-password">
+                  <label for="registerPassword" class="text-muted"><iconify-icon icon="solar:lock-password-bold-duotone" class="me-2 text-primary"></iconify-icon>Mật khẩu</label>
+                  <button class="password-toggle position-absolute end-0 top-50 translate-middle-y me-3 border-0 bg-transparent text-muted" type="button" onclick="togglePassword('registerPassword', this)" aria-label="Hiện hoặc ẩn mật khẩu">
+                    <iconify-icon icon="mdi:eye-outline" class="fs-5"></iconify-icon>
+                  </button>
+                </div>
+                <button class="btn btn-primary w-100 rounded-pill py-3 fw-bold shadow-sm" type="submit">Tạo tài khoản</button>
+              </form>
+              <div class="divider my-4 d-flex align-items-center">
+                <hr class="flex-grow-1 opacity-25">
+                <span class="mx-3 text-muted small text-uppercase">hoặc</span>
+                <hr class="flex-grow-1 opacity-25">
+              </div>
+              <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-3">
+                <button class="btn btn-outline-dark w-100 rounded-pill py-2 d-flex align-items-center justify-content-center gap-2">
+                  <iconify-icon icon="logos:google-icon" class="fs-5"></iconify-icon> Google
+                </button>
+                <button class="btn btn-outline-dark w-100 rounded-pill py-2 d-flex align-items-center justify-content-center gap-2">
+                  <iconify-icon icon="logos:facebook" class="fs-5"></iconify-icon> Facebook
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="bg-primary padding-medium">
+    <div class="container text-light">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-menu">
+            <img src="images/logo.png" alt="Aura Beauty Logo">
+            <p class="mt-4">Mỹ phẩm chọn lọc cho làn da khỏe, lớp trang điểm tinh tế và hương thơm mang dấu ấn riêng.</p>
+            <ul class="d-flex list-unstyled gap-3 mt-4 social-links">
+              <li><a href="#" aria-label="Facebook"><iconify-icon class="social-icon text-light fs-4" icon="ri:facebook-fill"></iconify-icon></a></li>
+              <li><a href="#" aria-label="Instagram"><iconify-icon class="social-icon text-light fs-4" icon="ri:instagram-fill"></iconify-icon></a></li>
+              <li><a href="#" aria-label="Pinterest"><iconify-icon class="social-icon text-light fs-4" icon="ri:pinterest-fill"></iconify-icon></a></li>
+              <li><a href="#" aria-label="YouTube"><iconify-icon class="social-icon text-light fs-4" icon="ri:youtube-fill"></iconify-icon></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h6 class="text-uppercase fw-bold text-light mb-4">Liên kết</h6>
+          <ul class="menu-list list-unstyled">
+            <li><a href="index.html" class="footer-link">Trang chủ</a></li>
+            <li><a href="about.html" class="footer-link">Giới thiệu</a></li>
+            <li><a href="shop.html" class="footer-link">Sản phẩm</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h6 class="text-uppercase fw-bold text-light mb-4">Tài khoản</h6>
+          <ul class="menu-list list-unstyled">
+            <li><a href="login.html" class="footer-link">Đăng nhập</a></li>
+            <li><a href="cart.html" class="footer-link">Giỏ hàng</a></li>
+            <li><a href="faq.html" class="footer-link">FAQ</a></li>
+            <li><a href="careers.html" class="footer-link">Tuyển dụng</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="text-uppercase fw-bold text-light mb-4">Nhận tin làm đẹp</h6>
+          <p>Gửi routine, ưu đãi và bài viết mới đến hộp thư của bạn mỗi tuần.</p>
+          <form class="footer-newsletter">
+            <input class="form-control" type="email" placeholder="Email của bạn">
+            <button class="btn btn-light" type="submit">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div id="footer-bottom" class="bg-primary">
+    <hr class="text-light m-0">
+    <div class="container text-light pt-3">
+      <div class="row">
+        <div class="col-md-6 copyright"><p>© 2026 Aura Beauty. All rights reserved.</p></div>
+        <div class="col-md-6 text-md-end"><p>Chỉnh sửa bởi NhomX</p></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/jquery-1.11.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/nav-active.js"></script>
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+  <script>
+    function switchTab(tab) {
+      const isLogin = tab === 'login';
+      document.getElementById('loginForm').style.display = isLogin ? 'block' : 'none';
+      document.getElementById('registerForm').style.display = isLogin ? 'none' : 'block';
+      document.getElementById('loginTab').classList.toggle('active', isLogin);
+      document.getElementById('registerTab').classList.toggle('active', !isLogin);
+    }
+    function togglePassword(inputId, btn) {
+      const input = document.getElementById(inputId);
+      const icon = btn.querySelector('iconify-icon');
+      const visible = input.type === 'text';
+      input.type = visible ? 'password' : 'text';
+      icon.setAttribute('icon', visible ? 'mdi:eye-outline' : 'mdi:eye-off-outline');
+    }
+  </script>
+</body>
+</html>

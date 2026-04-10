@@ -1,0 +1,23 @@
+/* ==========================================
+   PAGE HERO CHUNG - css/pages/hero.css
+   ========================================== */
+
+.page-hero {
+  background-size: cover;
+  background-position: center;
+  padding: 12rem 0 6rem;
+  position: relative;
+}
+
+.page-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(95, 11, 24, 0.82), rgba(95, 11, 24, 0.55));
+  z-index: 0;
+}
+
+.page-hero .container {
+  position: relative;
+  z-index: 1;
+}

@@ -1,0 +1,60 @@
+/* ==========================================
+   ABOUT PAGE - css/pages/about.css
+   ========================================== */
+
+.about-hero { background-image: url('../../images/beauty-about.png'); }
+
+.team-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(95,11,24,0.15);
+}
+.team-card img {
+  height: 300px;
+  object-fit: cover;
+  filter: grayscale(20%);
+  transition: filter 0.4s ease;
+}
+.team-card:hover img { filter: grayscale(0%); }
+
+.value-icon {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #5f0b18, #8b1a2b);
+  color: #fff;
+  margin: 0 auto 1.5rem;
+  transition: transform 0.3s ease;
+}
+.value-icon:hover { transform: scale(1.1) rotate(5deg); }
+
+.timeline-item {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 3rem;
+}
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 12px; top: 0; bottom: -3rem;
+  width: 2px;
+  background: linear-gradient(to bottom, #5f0b18, #ffdede);
+}
+.timeline-item:last-child::before { bottom: 0; }
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  left: 5px; top: 5px;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: #5f0b18;
+  border: 3px solid #fffbed;
+  box-shadow: 0 0 0 3px #5f0b18;
+}
+
+.stats-section { background: linear-gradient(135deg, #5f0b18, #8b1a2b); }
+.stat-number { font-size: 3rem; font-weight: 900; line-height: 1; }

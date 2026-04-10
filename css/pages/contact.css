@@ -1,0 +1,46 @@
+/* ==========================================
+   CONTACT PAGE - css/pages/contact.css
+   ========================================== */
+
+.contact-hero { background-image: url('../../images/beauty-contact.png'); }
+
+.contact-card {
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  background: #fff;
+}
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(95,11,24,0.1);
+}
+
+.contact-icon {
+  width: 70px; height: 70px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #5f0b18, #8b1a2b);
+  color: #fff;
+  margin: 0 auto 1rem;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+.contact-card:hover .contact-icon { transform: scale(1.1) rotate(5deg); }
+
+.contact-form .form-control {
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  border: 1px solid #e0d8d9;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.contact-form .form-control:focus {
+  border-color: #5f0b18;
+  box-shadow: 0 0 0 3px rgba(95,11,24,0.1);
+}
+
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <title>Aura Beauty - Giỏ Hàng</title>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="author" content="NhomX">
+  <meta name="keywords" content="mỹ phẩm, skincare, makeup, nước hoa, beauty ecommerce">
+  <meta name="description" content="Xem giỏ hàng Aura Beauty, kiểm tra sản phẩm, giá bán, mã ưu đãi và thông tin thanh toán.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+  <link rel="stylesheet" type="text/css" href="icomoon/icomoon.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
+  <link rel="stylesheet" type="text/css" href="css/vendor.css">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&amp;family=Lustria&amp;display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="preloader-wrapper">
+    <div class="preloader"></div>
+  </div>
+
+  <div class="offcanvas offcanvas-end" data-bs-scroll="true" tabindex="-1" id="offcanvasSearch" aria-labelledby="offcanvasSearchLabel">
+    <div class="offcanvas-header justify-content-between">
+      <h4 class="text-primary text-uppercase mb-0" id="offcanvasSearchLabel">Tìm kiếm</h4>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Đóng"></button>
+    </div>
+    <div class="offcanvas-body">
+      <form id="search-form" class="search-panel">
+        <input type="text" class="form-control" placeholder="Tìm serum, kem chống nắng, son dưỡng...">
+        <button class="btn btn-primary mt-3 w-100" type="submit">Tìm sản phẩm</button>
+      </form>
+      <div class="mt-4">
+        <p class="text-muted mb-2">Gợi ý nhanh</p>
+        <div class="d-flex flex-wrap gap-2">
+          <a class="quick-chip" href="shop.html">Serum</a>
+          <a class="quick-chip" href="shop.html">Chống nắng</a>
+          <a class="quick-chip" href="shop.html">Son dưỡng</a>
+          <a class="quick-chip" href="blog.html">Routine da dầu</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <nav aria-label="Điều hướng chính" class="main-menu d-flex navbar fixed-top navbar-expand-lg py-lg-4">
+    <div class="container">
+      <div class="main-logo">
+        <a href="index.html" aria-label="Aura Beauty">
+          <img src="images/logo.png" alt="Aura Beauty Logo" class="img-fluid">
+        </a>
+      </div>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Mở menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end bg-black" tabindex="-1" id="offcanvasNavbar">
+        <div class="offcanvas-header justify-content-between">
+          <img src="images/logo.png" alt="Aura Beauty Logo" class="offcanvas-logo">
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Đóng"></button>
+        </div>
+        <div class="offcanvas-body justify-content-between align-items-center">
+          <ul class="navbar-nav menu-list list-unstyled d-flex gap-md-2 ps-lg-4 mb-0">
+            <li class="nav-item"><a href="index.html" class="nav-link mx-2">Trang chủ</a></li>
+            <li class="nav-item"><a href="about.html" class="nav-link mx-2">Giới thiệu</a></li>
+            <li class="nav-item"><a href="shop.html" class="nav-link mx-2">Sản phẩm</a></li>
+            <li class="nav-item"><a href="blog.html" class="nav-link mx-2">Blog</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link mx-2">Liên hệ</a></li>
+            <li class="nav-item"><a href="faq.html" class="nav-link mx-2">FAQ</a></li>
+            <li class="nav-item"><a href="careers.html" class="nav-link mx-2">Tuyển dụng</a></li>
+          </ul>
+          <ul class="nav-actions d-flex list-unstyled m-0 align-items-center">
+            <li><a href="login.html" class="nav-icon-link" title="Đăng nhập" aria-label="Đăng nhập"><iconify-icon icon="healthicons:person"></iconify-icon></a></li>
+            <li><a href="cart.html" class="nav-icon-link cart-link" title="Giỏ hàng" aria-label="Giỏ hàng"><iconify-icon icon="mdi:cart"></iconify-icon><span>03</span></a></li>
+            <li><a href="#" class="nav-icon-link" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSearch" aria-controls="offcanvasSearch" title="Tìm kiếm" aria-label="Tìm kiếm"><iconify-icon icon="tabler:search"></iconify-icon></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+  <section class="page-hero cart-hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center">
+              <li class="breadcrumb-item"><a href="index.html" class="text-light">Trang chủ</a></li>
+              <li class="breadcrumb-item active text-light" aria-current="page">Giỏ hàng</li>
+            </ol>
+          </nav>
+          <h1 class="display-3 text-white text-uppercase fw-bold">Giỏ Hàng Của Bạn</h1>
+          <p class="lead text-white-50 mt-3">Kiểm tra sản phẩm yêu thích trước khi hoàn tất đơn hàng.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section class="padding-medium">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-8" data-aos="fade-up">
+
+            <!-- Progress bar -->
+            <div class="cart-progress bg-white p-4 rounded-4 shadow-sm mb-4 border border-1 border-light">
+              <p class="mb-2 fw-bold text-dark"><iconify-icon icon="solar:box-minimalistic-bold" class="text-primary me-2"></iconify-icon> Tuyệt vời! Đơn hàng của bạn đã được <span class="text-primary">Miễn phí vận chuyển toàn quốc</span></p>
+              <div class="progress" style="height: 10px;">
+                <div class="progress-bar bg-primary" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+              </div>
+            </div>
+
+            <!-- Cart Items -->
+            <div class="cart-item">
+              <img src="images/product-item15.jpg" alt="Serum Vitamin C Aura Glow 15%">
+              <div class="cart-item-info">
+                <h4>Serum Vitamin C Aura Glow 15%</h4>
+                <p>Glow treatment</p>
+              </div>
+              <div class="cart-qty">
+                <button type="button">-</button>
+                <input type="text" value="1" aria-label="Số lượng Serum Vitamin C Aura Glow 15%">
+                <button type="button">+</button>
+              </div>
+              <strong>890.000đ</strong>
+              <button class="remove-btn" type="button" aria-label="Xóa Serum Vitamin C Aura Glow 15%"><iconify-icon icon="mdi:close"></iconify-icon></button>
+            </div>
+
+            <div class="cart-item">
+              <img src="images/product-item14.jpg" alt="Hydra Veil Ceramide Cream">
+              <div class="cart-item-info">
+                <h4>Hydra Veil Ceramide Cream</h4>
+                <p>Barrier care</p>
+              </div>
+              <div class="cart-qty">
+                <button type="button">-</button>
+                <input type="text" value="2" aria-label="Số lượng Hydra Veil Ceramide Cream">
+                <button type="button">+</button>
+              </div>
+              <strong>650.000đ</strong>
+              <button class="remove-btn" type="button" aria-label="Xóa Hydra Veil Ceramide Cream"><iconify-icon icon="mdi:close"></iconify-icon></button>
+            </div>
+
+            <div class="cart-item">
+              <img src="images/product-item10.jpg" alt="Silk Shield Sunscreen SPF50">
+              <div class="cart-item-info">
+                <h4>Silk Shield Sunscreen SPF50</h4>
+                <p>Daily shield</p>
+              </div>
+              <div class="cart-qty">
+                <button type="button">-</button>
+                <input type="text" value="3" aria-label="Số lượng Silk Shield Sunscreen SPF50">
+                <button type="button">+</button>
+              </div>
+              <strong>450.000đ</strong>
+              <button class="remove-btn" type="button" aria-label="Xóa Silk Shield Sunscreen SPF50"><iconify-icon icon="mdi:close"></iconify-icon></button>
+            </div>
+            
+            <div class="gift-option mt-4 p-4 rounded-4 bg-light border border-1 border-light d-flex align-items-center justify-content-between">
+              <div class="d-flex align-items-center">
+                <iconify-icon icon="solar:gift-bold" class="text-primary fs-1 me-3"></iconify-icon>
+                <div>
+                  <h5 class="mb-1">Gói quà sang trọng Aura Signature</h5>
+                  <p class="mb-0 text-muted small">Thêm hộp quà cứng cáp và thiệp viết tay cho người thương.</p>
+                </div>
+              </div>
+              <div class="form-check form-switch fs-4">
+                <input class="form-check-input" type="checkbox" id="giftWrapSwitch">
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-left">
+            <aside class="summary-card shadow-sm p-4 rounded-4 bg-white border border-light">
+              <h3 class="mb-4">Tóm tắt đơn hàng</h3>
+              <div class="summary-row"><span>Tạm tính</span><strong>2.230.000đ</strong></div>
+              <div class="summary-row text-success"><span>Giảm giá (Member)</span><strong>-180.000đ</strong></div>
+              <div class="summary-row text-success"><span>Vận chuyển</span><strong>Miễn phí</strong></div>
+              <hr>
+              <div class="summary-row total fs-4 text-primary"><span>Tổng cộng</span><strong>2.050.000đ</strong></div>
+              <p class="text-end text-muted small mt-1">(Đã bao gồm VAT)</p>
+              <div class="coupon-input mt-4 mb-3">
+                <input type="text" class="form-control rounded-pill px-4 bg-light border-0" placeholder="Mã ưu đãi / Gift card">
+                <button class="btn btn-primary rounded-pill px-4 mt-2 w-100" type="button">Áp dụng mã</button>
+              </div>
+              <a href="shop.html" class="btn btn-primary w-100 rounded-pill py-3 fw-bold shadow-sm">Tiến hành thanh toán <iconify-icon icon="solar:arrow-right-line-duotone" class="ms-1 align-middle"></iconify-icon></a>
+              <a href="shop.html" class="btn btn-outline-primary w-100 mt-3 rounded-pill py-3 fw-bold">Tiếp tục mua sắm</a>
+              
+              <div class="secure-checkout mt-4 text-center">
+                <p class="small text-muted mb-2"><iconify-icon icon="solar:shield-check-bold" class="text-success"></iconify-icon> Thanh toán bảo mật 100%</p>
+                <div class="d-flex justify-content-center gap-2">
+                  <iconify-icon icon="logos:visa" class="fs-2"></iconify-icon>
+                  <iconify-icon icon="logos:mastercard" class="fs-2"></iconify-icon>
+                  <iconify-icon icon="ph:paypal-logo-fill" class="fs-2 text-primary"></iconify-icon>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="bg-primary padding-medium">
+    <div class="container text-light">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-menu">
+            <img src="images/logo.png" alt="Aura Beauty Logo">
+            <p class="mt-4">Mỹ phẩm chọn lọc cho làn da khỏe, lớp trang điểm tinh tế và hương thơm mang dấu ấn riêng.</p>
+            <ul class="d-flex list-unstyled gap-3 mt-4 social-links">
+              <li><a href="#" aria-label="Facebook"><iconify-icon class="social-icon text-light fs-4" icon="ri:facebook-fill"></iconify-icon></a></li>
+              <li><a href="#" aria-label="Instagram"><iconify-icon class="social-icon text-light fs-4" icon="ri:instagram-fill"></iconify-icon></a></li>
+              <li><a href="#" aria-label="Pinterest"><iconify-icon class="social-icon text-light fs-4" icon="ri:pinterest-fill"></iconify-icon></a></li>
+              <li><a href="#" aria-label="YouTube"><iconify-icon class="social-icon text-light fs-4" icon="ri:youtube-fill"></iconify-icon></a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h6 class="text-uppercase fw-bold text-light mb-4">Liên kết</h6>
+          <ul class="menu-list list-unstyled">
+            <li><a href="index.html" class="footer-link">Trang chủ</a></li>
+            <li><a href="about.html" class="footer-link">Giới thiệu</a></li>
+            <li><a href="shop.html" class="footer-link">Sản phẩm</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h6 class="text-uppercase fw-bold text-light mb-4">Tài khoản</h6>
+          <ul class="menu-list list-unstyled">
+            <li><a href="login.html" class="footer-link">Đăng nhập</a></li>
+            <li><a href="cart.html" class="footer-link">Giỏ hàng</a></li>
+            <li><a href="faq.html" class="footer-link">FAQ</a></li>
+            <li><a href="careers.html" class="footer-link">Tuyển dụng</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h6 class="text-uppercase fw-bold text-light mb-4">Nhận tin làm đẹp</h6>
+          <p>Gửi routine, ưu đãi và bài viết mới đến hộp thư của bạn mỗi tuần.</p>
+          <form class="footer-newsletter">
+            <input class="form-control" type="email" placeholder="Email của bạn">
+            <button class="btn btn-light" type="submit">Đăng ký</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div id="footer-bottom" class="bg-primary">
+    <hr class="text-light m-0">
+    <div class="container text-light pt-3">
+      <div class="row">
+        <div class="col-md-6 copyright"><p>© 2026 Aura Beauty. All rights reserved.</p></div>
+        <div class="col-md-6 text-md-end"><p>Chỉnh sửa bởi NhomX</p></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/jquery-1.11.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/nav-active.js"></script>
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+</body>
+</html>

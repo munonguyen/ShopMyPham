@@ -1,0 +1,95 @@
+/* ==========================================
+   CAREERS PAGE - css/pages/careers.css
+   ========================================== */
+
+.careers-hero { background-image: url('../../images/beauty-careers.png'); }
+
+.job-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+  transition: all 0.4s ease;
+  border-left: 4px solid transparent;
+}
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(95,11,24,0.1);
+  border-left-color: #5f0b18;
+}
+
+.job-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.job-tag-fulltime { background: #e8f5e9; color: #2e7d32; }
+.job-tag-parttime { background: #fff3e0; color: #e65100; }
+.job-tag-remote { background: #e3f2fd; color: #1565c0; }
+
+.perk-card {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #fff;
+  transition: all 0.4s ease;
+}
+.perk-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(95,11,24,0.1);
+}
+.perk-icon {
+  width: 70px; height: 70px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #5f0b18, #8b1a2b);
+  color: #fff;
+  margin: 0 auto 1.5rem;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+.perk-card:hover .perk-icon { transform: scale(1.1) rotate(5deg); }
+
+.process-step {
+  text-align: center;
+  position: relative;
+  padding: 0 1rem;
+}
+.process-step::after {
+  content: '';
+  position: absolute;
+  top: 35px; right: -50%;
+  width: 100%; height: 2px;
+  background: linear-gradient(to right, #5f0b18, #ffdede);
+  z-index: 0;
+}
+.process-step:last-child::after { display: none; }
+
+.step-number {
+  width: 70px; height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5f0b18, #8b1a2b);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 900;
+  margin: 0 auto 1rem;
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+.process-step:hover .step-number { transform: scale(1.1); }
+
+.apply-section {
+  background: linear-gradient(135deg, #5f0b18, #8b1a2b);
+  border-radius: 16px;
+}
+
+@media (max-width: 991px) {
+  .process-step::after { display: none; }
+}

@@ -1,0 +1,37 @@
+/* ==========================================
+   BLOG PAGE - css/pages/blog.css
+   ========================================== */
+
+.blog-hero { background-image: url('../../images/beauty-blog.png'); }
+
+.blog-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(95,11,24,0.1);
+}
+.blog-card img {
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.blog-card:hover img { transform: scale(1.05); }
+.blog-card .card-body { padding: 1.5rem; }
+
+.blog-tag { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; }
+
+.blog-featured {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.blog-featured img { height: 450px; object-fit: cover; }
+.blog-featured-content {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  padding: 2rem;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}

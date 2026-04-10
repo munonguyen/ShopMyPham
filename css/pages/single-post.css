@@ -1,0 +1,41 @@
+/* ==========================================
+   SINGLE POST PAGE - css/pages/single-post.css
+   ========================================== */
+
+.post-hero { background-image: url('../../images/beauty-blog.png'); }
+
+.post-content { font-size: 1.1rem; line-height: 2; }
+.post-content h3 { margin-top: 2rem; margin-bottom: 1rem; }
+.post-content img { border-radius: 12px; margin: 1.5rem 0; }
+.post-content blockquote {
+  border-left: 4px solid #5f0b18;
+  padding: 1.5rem 2rem;
+  margin: 2rem 0;
+  background: rgba(95,11,24,0.03);
+  border-radius: 0 8px 8px 0;
+  font-style: italic;
+}
+
+.sidebar-widget {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+.sidebar-widget h5 { border-bottom: 2px solid #5f0b18; padding-bottom: 0.5rem; }
+
+.related-post-item { transition: transform 0.3s ease; }
+.related-post-item:hover { transform: translateX(5px); }
+
+.share-btn {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid #5f0b18;
+  color: #5f0b18;
+  transition: all 0.3s ease;
+}
+.share-btn:hover { background: #5f0b18; color: #fff; }
+
+.author-card { border-radius: 12px; overflow: hidden; }

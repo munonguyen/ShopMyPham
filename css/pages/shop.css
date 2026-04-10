@@ -1,0 +1,23 @@
+/* ==========================================
+   SHOP PAGE - css/pages/shop.css
+   ========================================== */
+
+.shop-hero { background-image: url('../../images/beauty-shop.png'); }
+
+.filter-btn {
+  border: 1px solid #5f0b18;
+  background: transparent;
+  color: #5f0b18;
+  padding: 0.5rem 1.5rem;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-family: var(--heading-font);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: #5f0b18;
+  color: #fffbed;
+}
