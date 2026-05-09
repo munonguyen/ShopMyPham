@@ -2,45 +2,51 @@
    CONTACT PAGE - css/pages/contact.css
    ========================================== */
 
-.contact-hero { background-image: url('../../images/beauty-contact.png'); }
-
-.contact-card {
-  border-radius: 12px;
-  padding: 2rem;
-  text-align: center;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-  background: #fff;
-}
-.contact-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 15px 35px rgba(95,11,24,0.1);
+.contact-hero { 
+  background-image: url('../../images/beauty-contact.png'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  padding: 180px 0 120px;
 }
 
-.contact-icon {
-  width: 70px; height: 70px;
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  background: linear-gradient(135deg, #5f0b18, #8b1a2b);
-  color: #fff;
-  margin: 0 auto 1rem;
-  font-size: 1.5rem;
-  transition: transform 0.3s ease;
+.contact-hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(135deg, rgba(95, 11, 24, 0.85), rgba(34, 34, 34, 0.8));
+  z-index: 1;
 }
-.contact-card:hover .contact-icon { transform: scale(1.1) rotate(5deg); }
 
-.contact-form .form-control {
+.contact-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-hero h1 {
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  letter-spacing: 2px;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
   border-radius: 8px;
   padding: 1rem 1.25rem;
-  border: 1px solid #e0d8d9;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(0,0,0,0.05) !important;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  background: rgba(255,255,255,0.6) !important;
+  backdrop-filter: blur(5px);
 }
-.contact-form .form-control:focus {
-  border-color: #5f0b18;
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+  border-color: #5f0b18 !important;
   box-shadow: 0 0 0 3px rgba(95,11,24,0.1);
+  background: #fff !important;
 }
 
-.map-container {
-  border-radius: 12px;
+.map-wrapper {
+  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  box-shadow: var(--premium-shadow);
 }
