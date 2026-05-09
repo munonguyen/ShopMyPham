@@ -30,24 +30,30 @@
 }
 
 .login-card {
-  background: #fff;
-  border-radius: 16px;
+  background: var(--glass-bg, rgba(255, 255, 255, 0.85));
+  backdrop-filter: var(--glass-blur, blur(15px));
+  -webkit-backdrop-filter: var(--glass-blur, blur(15px));
+  border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.6));
+  border-radius: 20px;
   padding: 3rem;
-  box-shadow: 0 20px 60px rgba(95,11,24,0.08);
+  box-shadow: var(--premium-shadow, 0 20px 60px rgba(95,11,24,0.15));
 }
 
 .login-card .form-floating .form-control {
   border-radius: 10px;
-  border: 1.5px solid #e8e0e1;
+  border: 1px solid rgba(0,0,0,0.05);
+  background: rgba(255,255,255,0.6) !important;
+  backdrop-filter: blur(5px);
   padding: 1.2rem 1rem;
   height: auto;
   transition: all 0.3s ease;
 }
 .login-card .form-floating .form-control:focus {
   border-color: #5f0b18;
-  box-shadow: 0 0 0 4px rgba(95,11,24,0.08);
+  background: #fff !important;
+  box-shadow: 0 0 0 3px rgba(95,11,24,0.1);
 }
-.login-card .form-floating label { color: #999; }
+.login-card .form-floating label { color: #888; }
 
 .social-login-btn {
   width: 50px; height: 50px;
