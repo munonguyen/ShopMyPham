@@ -5,17 +5,20 @@
 .careers-hero { background-image: url('../../images/beauty-careers.png'); }
 
 .job-card {
-  background: #fff;
-  border-radius: 12px;
+  background: var(--glass-bg, rgba(255, 255, 255, 0.85));
+  backdrop-filter: var(--glass-blur, blur(15px));
+  -webkit-backdrop-filter: var(--glass-blur, blur(15px));
+  border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.6));
+  border-radius: 16px;
   padding: 2rem;
   margin-bottom: 1.5rem;
-  box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
   transition: all 0.4s ease;
   border-left: 4px solid transparent;
 }
 .job-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 15px 35px rgba(95,11,24,0.1);
+  box-shadow: var(--premium-shadow, 0 15px 35px rgba(95,11,24,0.1));
   border-left-color: #5f0b18;
 }
 
@@ -35,13 +38,16 @@
 .perk-card {
   text-align: center;
   padding: 2rem;
-  border-radius: 12px;
-  background: #fff;
+  border-radius: 16px;
+  background: var(--glass-bg, rgba(255, 255, 255, 0.85));
+  backdrop-filter: var(--glass-blur, blur(15px));
+  -webkit-backdrop-filter: var(--glass-blur, blur(15px));
+  border: 1px solid var(--glass-border, rgba(255, 255, 255, 0.6));
   transition: all 0.4s ease;
 }
 .perk-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 15px 35px rgba(95,11,24,0.1);
+  box-shadow: var(--premium-shadow, 0 15px 35px rgba(95,11,24,0.1));
 }
 .perk-icon {
   width: 70px; height: 70px;
