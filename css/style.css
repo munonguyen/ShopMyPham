@@ -112,6 +112,15 @@ CSS STRUCTURE:
   --grey-color: #dbdbdb;
   --light-grey-color: #ffdede;
   --light-primary-color: #fffbed;
+
+  /* Premium UI & Glassmorphism Variables */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --glass-shadow: 0 8px 32px 0 rgba(95, 11, 24, 0.15);
+  --glass-blur: blur(12px);
+  --premium-shadow: 0 15px 35px rgba(95, 11, 24, 0.1);
+  --premium-shadow-hover: 0 25px 45px rgba(95, 11, 24, 0.15);
+  --transition-smooth: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
 /* Fonts */
@@ -156,11 +165,16 @@ body {
 .btn {
   --bs-btn-font-family: var(--heading-font);
   padding: 1.2rem 2rem;
-  transition: all 0.3s ease-in;
+  transition: var(--transition-smooth, all 0.4s ease);
   letter-spacing: 0.02375rem;
   font-size: 0.9375rem;
-  font-weight: 400;
+  font-weight: 600;
   text-transform: uppercase;
+  border-radius: 50px;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(95, 11, 24, 0.2);
 }
 
 .btn-primary {
@@ -3558,4 +3572,45 @@ h4:not(.text-white):not(.text-light),
 /* 10. Luxurious Banner Overlay */
 .home-hero-overlay {
   background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(95,11,24,0.8) 100%);
+}
+
+/* Premium Utilities */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 16px;
+  transition: var(--transition-smooth);
+}
+
+.glass-card:hover {
+  box-shadow: var(--premium-shadow-hover);
+  transform: translateY(-5px);
+}
+
+.premium-shadow {
+  box-shadow: var(--premium-shadow);
+  transition: var(--transition-smooth);
+}
+
+.premium-shadow:hover {
+  box-shadow: var(--premium-shadow-hover);
+}
+
+.hover-elevate {
+  transition: var(--transition-smooth);
+}
+
+.hover-elevate:hover {
+  transform: translateY(-5px) scale(1.02);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--accent-color) 0%, #a0152a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
 }
